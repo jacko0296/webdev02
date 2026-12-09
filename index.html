@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		body{background-color:lightgrey;}
+		h1{text-align: center;}
+		p{text-align: center;
+		}
+		header{margin-bottom: 20px;}
+		a{color: white;}
+		nav{text-align: right;
+			color: white;}
+		#wall{background-color: darkblue;
+			color: white;}
+		#part2{text-align: left;
+			width: 65%;
+			background-color: white;
+			padding: 8px;
+			box-sizing: border-box;
+		margin-bottom: 20px;
+	    display: flow-root;}
+		#part2 img {
+			float: right;
+			width: 65px;
+			height: auto;
+		}
+		#part3{text-align: left;
+			width: 65%;
+			background-color: white;
+			padding: 8px;
+			box-sizing: border-box;
+		margin-bottom: 20px;
+	    display: flow-root;}
+		#part3 img {
+			float: right;
+			width: 100px;
+			display: flow-root;
+		}
+		.content{
+			background-color: white;
+			padding: 12px;
+			margin-bottom: 20px;
+		}
+		#quicklinks{
+			float: right;
+			width: 30%;
+			background-color: white;
+			padding: 12px;
+			box-sizing: border-box;
+		}
+		#quicklinks a{
+			color: blue;
+		}
+		#quicklinks p{
+			text-align: left;
+		}
+		.htmlsection{
+			clear: both;
+			background-color: white;
+			padding: 20px;
+			margin: 10px;
+			min-height: 200px;
+		}
+		.cssSection{
+			clear: both;
+			background-color: white;
+			padding: 20px;
+			margin: 10px;
+			min-height: 200px;
+		}
+		.backtotop{
+			float: right;
+			background-color: royalblue;
+			color: white;
+			font-size: 30px;
+			border-radius: 50%;
+			padding: 10px 20px;
+			text-decoration: none;
+			margin: 20px;
+		}
+		.htmlsection p {text-align: left;}
+		.cssSection p {text-align: left;}
+		.example{
+			background-color: steelblue;
+			color: aliceblue;
+			padding: 10px;
+			width: 50%;
+		}
+		footer{
+			background-color: steelblue;
+			color: aliceblue;
+			text-align: center;
+			padding: 15px;
+		}
+	</style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>index</title>
+</head>
+<body>
+	<div id="wall">
+	<header id="top">
+		<h1>HTML & CSS GUIDE</h1>
+	    <p>A beginners guide to getting started</p>
+	    <nav>
+	    	<a href="">HTML</a>
+	    	<a href="">CSS</a>
+	    	<a href="">Examples</a>
+	    </nav>
+	</header>
+	</div>
+	<aside id="quicklinks">
+		<h2>Quicklinks</h2>
+		<p><a href="https://www.w3schools.com">W3Schools</a></p>
+		<p><a href="https://developer.modzilla.org">MDN Webdocs</a></p>
+		<p><a href="https://www.sublimetext.com">Sublime Text</a></p>
+		<p><a href="#">Link to FTP Upload</a></p>
+	</aside>
+	<div id="part2" class="content">
+		<h2>What is HTML</h2><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/960px-HTML5_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170517184425">
+		<p>HTML is a standardised system for tagging text files that creates the structure for just about every page that we find and use on the web. It’s HTML that adds in page breaks, paragraphs, bold lettering, italics, and more. HTML works to build this structure by using tags that tell browsers what to do with text. 
+
+	</div>
+	<div id="part3" class="content">
+		<h2>What is CSS</h2><img src="https://img.icons8.com/color/1200/css3.jpg">
+		<p>CSS code is the set of style rules written in Cascading Style Sheets (CSS) that controls how HTML elements look—such as colors, fonts, spacing, and layout—on a webpage.
+			 It defines presentation separately from content and can be applied inline, internally, or through external .css files.</p>
+	</div>
+	<div class="htmlsection">
+		<h2>HTML</h2>
+		<p>HTML uses tags to structure a webpage</p>
+		<p class="example">&lt;h1&gt; This is a heading&lt;/h1&gt;</p>
+		<p class="example">&lt;p&gt;This is a paragraph&lt;/p&gt;</p>
+	</div>
+	<div class="cssSection">
+		<h2>CSS</h2>
+		<p>CSS is used to style HTML elements on a webpage.</p>
+		<p class="example">p {color: red;}</p>
+		<p class="example">h1 {font-size: 30px;}</p>
+	</div>
+	<a href="#top" class="backtotop">🡑</a>
+	<footer>
+		<p>CIFET Copyright Jack Hynes 2026</p>
+	</footer>
+</body>
+</html>
